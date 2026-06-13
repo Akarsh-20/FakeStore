@@ -1,0 +1,1 @@
+chore: update favicon to laundry.png
